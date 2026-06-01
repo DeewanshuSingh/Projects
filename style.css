@@ -1,0 +1,79 @@
+body{
+ font-style: Arial;
+}
+
+.nav-bar{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #FBF7FF;
+    width: auto;
+    height:40px;
+    /* color: black; */
+}
+
+.head{
+    color: darkblue;
+}
+
+.heading{
+    color:darkblue;
+    
+}
+.heading1{
+    text-align: center;
+}
+
+.headingproduct{
+    text-align: center;
+    color: darkblue;
+}
+.headingnotebook{
+    color:green;
+}
+.headingpen{
+    color:green;
+}
+.headingitems{
+    color: green;
+}
+.about{
+    color: darkblue;
+    text-align: center;
+}
+
+.contact{
+    text-align: center;
+    color: darkblue;
+}
+
+.notebook{
+    justify-content:space-evenly;
+    text-align: center;
+    display: flex;
+}
+.pens{
+    justify-content:space-evenly;
+    text-align: center;
+    display: flex;
+}
+.otheritems{
+    justify-content:space-evenly;
+    text-align: center;
+    display: flex;
+}
+.color{
+    background-color:#FBF7FF;
+}
+.headingcolor{
+    background-color:#FBF7FF ;
+}
+.aboutcolor{
+    background-color:#FBF7FF ;
+}
+.contactcolor{
+background-color: #FBF7FF;    
+}
+.copyrightcolor{
+    background-color:#FBF7FF ;
+}
